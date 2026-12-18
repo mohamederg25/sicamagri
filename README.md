@@ -1,8 +1,20 @@
+<!-- PORTFOLIO
+{
+  "title": "SICAMAGRI",
+  "summary": "Full-stack nursery and seed production management platform: seed lots, germination tests, production planning, inventory, real-time alerts and role-based access.",
+  "image": "docs/screenshot.png",
+  "tags": ["React 19", "Express 5", "MongoDB", "Socket.IO", "Vite", "Tailwind CSS", "JWT"],
+  "demo": null,
+  "featured": true,
+  "status": "completed"
+}
+-->
+
 <div align="center">
 
-# 🌱 PEP — Pépinière Management System
+# 🌱 SICAMAGRI
 
-**Enterprise-Grade Nursery & Seed Production Management Platform**
+**Nursery & Seed Production Management Platform**
 
 [![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)](https://react.dev)
 [![Express](https://img.shields.io/badge/Express-5-000000?logo=express&logoColor=white)](https://expressjs.com)
@@ -11,63 +23,84 @@
 [![Socket.IO](https://img.shields.io/badge/Socket.IO-4-010101?logo=socket.io&logoColor=white)](https://socket.io)
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 
-**PEP** is a complete, modern web application for managing nurseries, seed lots, germination testing, production planning, and inventory tracking — built for agricultural professionals who demand reliability, real-time insights, and operational efficiency.
+**SICAMAGRI** is a modern web application for managing nurseries, seed lots, germination testing, production planning and inventory, built for agricultural professionals who need reliability and real-time visibility.
 
-> ⚡ **From seed to harvest — track every stage of your nursery production lifecycle.**
+> ⚡ **From seed to harvest: track every stage of your nursery production lifecycle.**
+
+![SICAMAGRI dashboard](docs/screenshot.png)
+
+[✨ Features](#-features) • [📸 Screenshots](#-screenshots) • [🏗️ Architecture](#️-architecture) • [🛠️ Tech Stack](#️-tech-stack) • [🚀 Quick Start](#-quick-start) • [📁 Structure](#-project-structure) • [🗺️ Roadmap](#️-roadmap) • [🤝 Contact](#-contact)
+
+</div>
 
 ---
 
-[✨ Features](#-features) • [📸 Screenshots](#-screenshots) • [🏗️ Architecture](#️-architecture) • [🚀 Quick Start](#-quick-start) • [📖 Documentation](#-documentation) • [🛠️ Tech Stack](#️-tech-stack) • [🤝 Support](#-support)
+## 🎯 About
 
-</div>
+Nursery operations involve many moving parts: seed reception, germination tests, sowing schedules, transfers between warehouses and harvest forecasting. SICAMAGRI brings all of it into one platform, with live notifications when something goes wrong and a role-based interface so each person sees only what they need.
+
+**Who it is for:** nursery managers, agricultural engineers, field employees and auditors.
 
 ---
 
 ## ✨ Features
 
 ### 🌿 Nursery Management
-- **Multi-nursery dashboard** — manage unlimited nurseries with role-based access
-- **Employee assignment** — assign workers to specific nurseries with granular permissions
-- **Real-time supervision** — monitor all nurseries from a single command center
-- **Smart alerts** — automatic anomaly detection with instant notifications
+- **Multi-nursery dashboard** with role-based access
+- **Employee assignment** to specific nurseries with granular permissions
+- **Central supervision** of all nurseries from a single view
+- **Smart alerts** with automatic anomaly detection
 
-### 📦 Seed Lot & Stock Tracking
-- **Complete lot lifecycle** — from reception to production readiness
-- **Germination testing** — track test results with pass/fail thresholds
-- **Multi-warehouse stock** — manage seed inventory across multiple storage locations
-- **Barcode-ready codes** — auto-generated identifiers for physical inventory
+### 📦 Seed Lots & Stock
+- **Full lot lifecycle** from reception to production readiness
+- **Germination testing** with pass/fail thresholds
+- **Multi-warehouse stock** across several storage locations
+- **Auto-generated codes** ready for physical inventory labels
 
 ### 📊 Production Planning
-- **Calendar-based cycles** — define production rules by sowing period
-- **Automatic duration calculation** — min/max production days with maturity windows
-- **Overlap detection** — intelligent conflict checking between cycles
-- **Harvest forecasting** — projected readiness dates based on sowing dates
+- **Calendar-based cycles** defined by sowing period
+- **Automatic duration calculation** with min/max days and maturity windows
+- **Overlap detection** between production cycles
+- **Harvest forecasting** from sowing dates
 
 ### 🔔 Real-Time Notifications
-- **WebSocket-powered** — instant alerts on anomalies, stock depletion, and transfers
-- **Critical & warning levels** — severity-based alerting with sound notifications
-- **Browser tab badges** — unread count displayed in page title
-- **Persistent notification queue** — last 50 events stored in memory
+- **WebSocket-powered** alerts for anomalies, stock depletion and transfers
+- **Critical and warning levels** with sound notifications
+- **Unread badge** shown in the browser tab title
+- **In-memory queue** holding the last 50 events
 
 ### 👥 Role-Based Access Control
+
 | Role | Permissions |
-|------|------------|
-| **Admin** | Full access — manage users, cycles, all nurseries |
+|------|-------------|
+| **Admin** | Full access: users, cycles, all nurseries |
 | **Ingénieur** | Production rules, lot management, nursery oversight |
-| **Employé** | Daily operations — semis, stock, transfers |
-| **Visiteur** | Read-only access — dashboards & reports |
+| **Employé** | Daily operations: sowing, stock, transfers |
+| **Visiteur** | Read-only dashboards and reports |
 
 ### 📈 Export & Reporting
-- **Excel export** — one-click data export for all modules
-- **Search & filter** — real-time filtering across all views
-- **Sortable tables** — click-to-sort on any column
-- **Comprehensive history** — full audit trail of all operations
+- **Excel and PDF export** for the main modules
+- **Real-time search and filters** on every view
+- **Sortable tables** on any column
+- **Full history** of operations
 
-### 📱 Additional Capabilities
-- **Supplier management** — vendor directory for seed procurement
-- **Variety catalog** — plant variety database with attributes
-- **External withdrawals** — track seed movements outside the system
-- **Profile management** — user profiles with customizable preferences
+### 📱 Also Included
+- Supplier directory for seed procurement
+- Plant variety catalog with attributes
+- Tracking of external seed withdrawals
+- User profiles with preferences
+
+---
+
+## 📸 Screenshots
+
+| Dashboard | Production Planning |
+|-----------|---------------------|
+| ![Dashboard](docs/screenshot.png) | ![Planning](docs/planning.png) |
+
+| Seed Lots & Stock | Notifications |
+|-------------------|---------------|
+| ![Lots](docs/lots.png) | ![Notifications](docs/notifications.png) |
 
 ---
 
@@ -75,48 +108,41 @@
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
-│                    FRONTEND (React 19 + Vite)               │
-│  ┌──────────┐ ┌──────────┐ ┌──────────┐ ┌──────────────┐  │
-│  │ Dashboard│ │ Nursery  │ │   Lots   │ │  Production  │  │
-│  │  Views   │ │ Manager  │ │  & Stock │ │   Planning   │  │
-│  └────┬─────┘ └────┬─────┘ └────┬─────┘ └──────┬───────┘  │
-│       └────────────┴────────────┴──────────────┘           │
-│                        │ Axios (HTTP)                      │
-│                        │ Socket.IO Client (WS)             │
-└────────────────────────┼───────────────────────────────────┘
-                         │
-┌────────────────────────┼───────────────────────────────────┐
-│               BACKEND (Express 5 + Socket.IO)              │
-│  ┌──────────────────────────────────────────────────────┐  │
-│  │              REST API  /  WebSocket Events           │  │
-│  └──────────┬──────────────────────────────────┬────────┘  │
-│             │                                  │           │
-│  ┌──────────▼──────────┐      ┌────────────────▼─────────┐ │
-│  │   Controllers +     │      │   Socket Service         │ │
-│  │   Services (Logic)  │      │   Real-time Events       │ │
-│  └──────────┬──────────┘      └──────────────────────────┘ │
-│             │                                              │
-│  ┌──────────▼──────────┐                                   │
-│  │   Mongoose Models   │                                   │
-│  │   (ODM / ORM)       │                                   │
-│  └──────────┬──────────┘                                   │
-└─────────────┼──────────────────────────────────────────────┘
+│                  FRONTEND (React 19 + Vite)                 │
+│  ┌──────────┐ ┌──────────┐ ┌──────────┐ ┌──────────────┐    │
+│  │Dashboard │ │ Nursery  │ │  Lots &  │ │  Production  │    │
+│  │  Views   │ │ Manager  │ │  Stock   │ │   Planning   │    │
+│  └────┬─────┘ └────┬─────┘ └────┬─────┘ └──────┬───────┘    │
+│       └────────────┴────────────┴──────────────┘            │
+│                  Axios (HTTP) · Socket.IO Client (WS)       │
+└────────────────────────────┬────────────────────────────────┘
+                             │
+┌────────────────────────────┼────────────────────────────────┐
+│              BACKEND (Express 5 + Socket.IO)                │
+│  ┌───────────────────────────────────────────────────────┐  │
+│  │             REST API  /  WebSocket events             │  │
+│  └──────────┬─────────────────────────────────┬──────────┘  │
+│  ┌──────────▼──────────┐       ┌──────────────▼──────────┐  │
+│  │ Controllers +       │       │ Socket service          │  │
+│  │ Services (logic)    │       │ Real-time events        │  │
+│  └──────────┬──────────┘       └─────────────────────────┘  │
+│  ┌──────────▼──────────┐                                    │
+│  │  Mongoose models    │                                    │
+│  └──────────┬──────────┘                                    │
+└─────────────┼───────────────────────────────────────────────┘
               │
-┌─────────────▼──────────────────────────────────────────────┐
-│                    MongoDB (Atlas / Local)                   │
-│  ┌──────────┐ ┌──────────┐ ┌──────────┐ ┌──────────────┐  │
-│  │  Users   │ │Nurseries │ │   Lots   │ │  Production  │  │
-│  │          │ │          │ │  & Stock │ │    Rules     │  │
-│  └──────────┘ └──────────┘ └──────────┘ └──────────────┘  │
+┌─────────────▼───────────────────────────────────────────────┐
+│                 MongoDB (Atlas or local)                    │
+│   Users · Nurseries · Lots & Stock · Production rules       │
 └─────────────────────────────────────────────────────────────┘
 ```
 
 ### 🔐 Security
-- **JWT authentication** via httpOnly cookies (XSS-proof)
-- **Role-based middleware** — route-level authorization
-- **Helmet security headers** — CSP, XSS, clickjacking protection
-- **Rate limiting** — 2,000 req/15min per IP
-- **Input validation** — payload size limits & sanitization
+- **JWT authentication** stored in httpOnly cookies, out of reach of XSS
+- **Role-based middleware** for route-level authorization
+- **Helmet** security headers (CSP, XSS, clickjacking protection)
+- **Rate limiting** of 2,000 requests per 15 minutes per IP
+- **Input validation** with payload size limits and sanitization
 
 ---
 
@@ -124,105 +150,93 @@
 
 | Layer | Technology | Purpose |
 |-------|-----------|---------|
-| **Frontend** | React 19 + Vite 6 | Modern SPA with lazy-loaded code splitting |
-| **UI** | Lucide Icons + Tailwind CSS | Clean, responsive interface |
-| **Charts** | Recharts | Production & activity visualizations |
-| **State** | React Context | Global state management |
-| **Networking** | Axios + Socket.IO Client | REST API + WebSocket real-time |
-| **Backend** | Express 5 | RESTful API server |
-| **Database** | MongoDB 7 + Mongoose 9 | Flexible document-oriented storage |
-| **Auth** | jsonwebtoken + bcryptjs | Secure password hashing & JWT |
-| **Real-time** | Socket.IO 4 | Live notifications & updates |
-| **Export** | ExcelJS + jsPDF | Data export to Excel & PDF |
+| **Frontend** | React 19 + Vite 6 | SPA with lazy-loaded, code-split pages |
+| **UI** | Tailwind CSS + Lucide Icons | Responsive interface |
+| **Charts** | Recharts | Production and activity charts |
+| **State** | React Context | Global state |
+| **Networking** | Axios + Socket.IO Client | REST API and real-time updates |
+| **Backend** | Express 5 | REST API server |
+| **Database** | MongoDB 7 + Mongoose 9 | Document storage |
+| **Auth** | jsonwebtoken + bcryptjs | JWT and password hashing |
+| **Real-time** | Socket.IO 4 | Live notifications |
+| **Export** | ExcelJS + jsPDF | Excel and PDF export |
 
 ---
 
 ## 🚀 Quick Start
 
-### 📋 Prerequisites
-- **Node.js** ≥ 18.x
-- **MongoDB** ≥ 6.0 (local or Atlas)
-- **npm** ≥ 9.x
+### Prerequisites
+- **Node.js** 18 or later
+- **MongoDB** 6.0 or later (local or Atlas)
+- **npm** 9 or later
 
-### 🪟 Windows
+### 1. Clone and install
 ```bash
-# 1. Clone the repository
 git clone https://github.com/mohamederg25/sicamagri.git
 cd sicamagri
 
-# 2. Install dependencies
 cd backend && npm install
 cd ../frontend && npm install
-
-# 3. Launch everything (double-click or terminal)
-Start-Project.bat
 ```
-Opens automatically at **http://localhost:5173** 🎉
 
-### 🐧 Linux / macOS
+### 2. Configure the environment
 ```bash
-# 1. Clone the repository
-git clone https://github.com/mohamederg25/sicamagri.git
-cd sicamagri
-
-# 2. Install dependencies
-cd backend && npm install
-cd ../frontend && npm install
-
-# 3. Launch in development mode
-./start.sh --dev
+cp backend/.env.example backend/.env
 ```
-Opens automatically at **http://localhost:5173** 🎉
 
-### 🔧 Manual Setup (Any OS)
+| Variable | Description | Example |
+|----------|-------------|---------|
+| `PORT` | Backend port | `5000` |
+| `MONGO_URI` | MongoDB connection string | `mongodb://localhost:27017/sicamagri` |
+| `JWT_SECRET` | Secret used to sign tokens (use a long random value) | `change-me` |
+| `NODE_ENV` | `development` or `production` | `development` |
+
+### 3. Run the app
+
+**Option A: launcher scripts**
+
+| OS | Command |
+|----|---------|
+| Windows | Double-click `Start-Project.bat` |
+| Linux / macOS | `./start.sh --dev` |
+
+**Option B: manual (any OS)**
 ```bash
-# Backend
+# Terminal 1: backend
 cd backend
-npm install
-npm run seed        # Seed demo data
-npm run dev         # http://localhost:5000
+npm run seed      # load demo data
+npm run dev       # http://localhost:5000
 
-# Frontend (separate terminal)
+# Terminal 2: frontend
 cd frontend
-npm install
-npm run dev         # http://localhost:5173
+npm run dev       # http://localhost:5173
 ```
 
-### 👤 Demo Credentials
+Then open **http://localhost:5173** 🎉
+
+### 👤 Demo Accounts
 
 | Email | Password | Role |
 |-------|----------|------|
-| `admin@test.com` | `password123` | **Admin** — Full access |
-| `ingenieur1@test.com` | `password123` | **Ingénieur** — Operations |
-| `employe1@test.com` | `password123` | **Employé** — Daily tasks |
-| `visitor1@test.com` | `password123` | **Visiteur** — Read-only |
+| `admin@test.com` | `password123` | Admin |
+| `ingenieur1@test.com` | `password123` | Ingénieur |
+| `employe1@test.com` | `password123` | Employé |
+| `visitor1@test.com` | `password123` | Visiteur |
+
+> ⚠️ These accounts are for local demos only. Run `npm run clear` and create real users before any production use.
 
 ---
 
 ## ☁️ Production Deployment (Ubuntu)
 
-### Automated Setup
 ```bash
-sudo ./install.sh   # Installs Node.js 18, MongoDB, dependencies
-```
+sudo ./install.sh        # installs Node.js 18, MongoDB and dependencies
 
-### Deploy Application
-```bash
 cd /var/www
 git clone https://github.com/mohamederg25/sicamagri.git
 cd sicamagri
-./start.sh          # Builds frontend, seeds DB, starts on port 5000
-```
-
-### Environment Configuration
-Copy and customize environment files:
-```bash
-cp backend/.env.example backend/.env
-# Edit backend/.env with your settings:
-#   PORT=5000
-#   MONGO_URI=mongodb://your-mongo-uri/pepiniere
-#   JWT_SECRET=your-secure-secret-key
-#   NODE_ENV=production
+cp backend/.env.example backend/.env   # set NODE_ENV=production and a strong JWT_SECRET
+./start.sh               # builds the frontend, seeds the DB, serves on port 5000
 ```
 
 ---
@@ -231,14 +245,14 @@ cp backend/.env.example backend/.env
 
 | Command | Action |
 |---------|--------|
-| `./start.sh` | Build + seed + start (production mode) |
+| `./start.sh` | Build, seed and start (production) |
 | `./start.sh --dev` | Start in development mode |
 | `sudo ./install.sh` | Install system dependencies |
-| `cd backend && npm run seed` | Seed database with demo data |
-| `cd backend && npm run clear` | Clear all database collections |
-| `cd backend && npm run dev` | Start backend with hot-reload |
-| `cd frontend && npm run build` | Build frontend for production |
-| `cd frontend && npm run dev` | Start frontend dev server |
+| `cd backend && npm run dev` | Backend with hot reload |
+| `cd backend && npm run seed` | Seed demo data |
+| `cd backend && npm run clear` | Clear all collections |
+| `cd frontend && npm run dev` | Frontend dev server |
+| `cd frontend && npm run build` | Production build |
 
 ---
 
@@ -246,49 +260,73 @@ cp backend/.env.example backend/.env
 
 ```
 sicamagri/
-├── backend/                     # Express API Server
-│   ├── config/                  # Database connection
-│   ├── controllers/             # Route handlers
-│   ├── middleware/              # Auth, error handling
-│   ├── models/                  # Mongoose schemas
-│   ├── routes/                  # API route definitions
-│   ├── scripts/                 # Seed & clear scripts
-│   ├── services/                # Business logic
-│   ├── utils/                   # Helpers & utilities
-│   └── server.js                # Entry point
-├── frontend/                    # React SPA
+├── backend/                 # Express API
+│   ├── config/              # Database connection
+│   ├── controllers/         # Route handlers
+│   ├── middleware/          # Auth and error handling
+│   ├── models/              # Mongoose schemas
+│   ├── routes/              # API routes
+│   ├── scripts/             # Seed and clear scripts
+│   ├── services/            # Business logic and sockets
+│   ├── utils/               # Helpers
+│   └── server.js            # Entry point
+├── frontend/                # React SPA
 │   ├── src/
-│   │   ├── api/                 # Axios client
-│   │   ├── components/          # Reusable UI components
-│   │   ├── context/             # Auth & app state
-│   │   ├── hooks/               # Custom React hooks
-│   │   ├── pages/               # Page components (code-split)
-│   │   ├── services/            # API service wrappers
-│   │   └── utils/               # Date, style, alert helpers
+│   │   ├── api/             # Axios client
+│   │   ├── components/      # Reusable UI
+│   │   ├── context/         # Auth and app state
+│   │   ├── hooks/           # Custom hooks
+│   │   ├── pages/           # Code-split pages
+│   │   ├── services/        # API wrappers
+│   │   └── utils/           # Date, style and alert helpers
 │   ├── index.html
 │   └── vite.config.js
-├── install.sh                   # Server setup script
-├── start.sh                     # Launch script
-├── Start-Project.bat            # Windows launcher
-├── Start-Project.ps1            # PowerShell launcher
-└── seed.sh                      # Standalone seed script
+├── docs/                    # Screenshots used in this README
+├── install.sh               # Server setup
+├── start.sh                 # Launch script
+├── Start-Project.bat        # Windows launcher
+├── Start-Project.ps1        # PowerShell launcher
+└── seed.sh                  # Standalone seed script
 ```
 
 ---
 
-## 🤝 Support & Contact
+## 🗺️ Roadmap
 
-<div align="center">
-
-**PEP — Pépinière Management System**  
-Built with ❤️ for agricultural professionals
-
-📧 **Email:** [mohamed.erguez@gmail.com](mailto:mohamed.erguez@gmail.com)  
-🐙 **GitHub:** [@mohamederg25](https://github.com/mohamederg25)  
-📄 **License:** MIT — see [LICENSE](LICENSE)
+- [x] Multi-nursery management with role-based access
+- [x] Seed lot tracking and germination tests
+- [x] Production planning with harvest forecasting
+- [x] Real-time notifications
+- [x] Excel and PDF export
+- [ ] Automated test suite
+- [ ] Docker and docker-compose setup
+- [ ] Multi-language interface (FR / AR / EN)
+- [ ] Mobile-friendly offline mode
 
 ---
 
-⭐ *If you find this project useful, please consider giving it a star!*
+## 🤝 Contributing
+
+Contributions and suggestions are welcome.
+
+1. Fork the repository
+2. Create a branch: `git checkout -b feature/my-feature`
+3. Commit your changes: `git commit -m "Add my feature"`
+4. Push: `git push origin feature/my-feature`
+5. Open a Pull Request
+
+---
+
+## 📬 Contact
+
+<div align="center">
+
+**SICAMAGRI** · Built with ❤️ for agricultural professionals
+
+📧 [mohamed.erguez@gmail.com](mailto:mohamed.erguez@gmail.com)
+🐙 [@mohamederg25](https://github.com/mohamederg25)
+📄 Released under the MIT License. See [LICENSE](LICENSE).
+
+⭐ *If you find this project useful, please give it a star!*
 
 </div>
